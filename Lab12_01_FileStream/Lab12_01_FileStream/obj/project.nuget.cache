@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "r4vO3VaCIDo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Student\\source\\repos\\Lab12_01_FileStream\\Lab12_01_FileStream\\Lab12_01_FileStream.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Student\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.304\\microsoft.net.sdk.compilers.toolset.9.0.304.nupkg.sha512"
+  ],
+  "logs": []
+}

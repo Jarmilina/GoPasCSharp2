@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\bin\Debug\net8.0\Lab12_01_FileStream.exe
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\bin\Debug\net8.0\Lab12_01_FileStream.deps.json
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\bin\Debug\net8.0\Lab12_01_FileStream.runtimeconfig.json
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\bin\Debug\net8.0\Lab12_01_FileStream.dll
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\bin\Debug\net8.0\Lab12_01_FileStream.pdb
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\obj\Debug\net8.0\Lab12_01_FileStream.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\obj\Debug\net8.0\Lab12_01_FileStream.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\obj\Debug\net8.0\Lab12_01_FileStream.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\obj\Debug\net8.0\Lab12_01_FileStream.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\obj\Debug\net8.0\Lab12_01_FileStream.dll
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\obj\Debug\net8.0\refint\Lab12_01_FileStream.dll
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\obj\Debug\net8.0\Lab12_01_FileStream.pdb
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\obj\Debug\net8.0\Lab12_01_FileStream.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab12_01_FileStream\Lab12_01_FileStream\obj\Debug\net8.0\ref\Lab12_01_FileStream.dll
