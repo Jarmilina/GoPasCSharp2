@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZSiVZYWPl7Y=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Student\\source\\repos\\Lab05_01_UsingDelegates8\\Lab05_01_UsingDelegates8\\Lab05_01_UsingDelegates8.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Student\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.304\\microsoft.net.sdk.compilers.toolset.9.0.304.nupkg.sha512"
+  ],
+  "logs": []
+}

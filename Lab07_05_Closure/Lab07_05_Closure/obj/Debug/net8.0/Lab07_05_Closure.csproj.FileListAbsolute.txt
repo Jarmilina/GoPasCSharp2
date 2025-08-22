@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\bin\Debug\net8.0\Lab07_05_Closure.exe
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\bin\Debug\net8.0\Lab07_05_Closure.deps.json
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\bin\Debug\net8.0\Lab07_05_Closure.runtimeconfig.json
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\bin\Debug\net8.0\Lab07_05_Closure.dll
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\bin\Debug\net8.0\Lab07_05_Closure.pdb
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\obj\Debug\net8.0\Lab07_05_Closure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\obj\Debug\net8.0\Lab07_05_Closure.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\obj\Debug\net8.0\Lab07_05_Closure.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\obj\Debug\net8.0\Lab07_05_Closure.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\obj\Debug\net8.0\Lab07_05_Closure.dll
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\obj\Debug\net8.0\refint\Lab07_05_Closure.dll
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\obj\Debug\net8.0\Lab07_05_Closure.pdb
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\obj\Debug\net8.0\Lab07_05_Closure.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab07_05_Closure\Lab07_05_Closure\obj\Debug\net8.0\ref\Lab07_05_Closure.dll

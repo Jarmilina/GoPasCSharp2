@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\Lab03_02_ArrayAndCollections\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3FA429B-81E0-431C-AE1A-25A44063E6AD}|Lab03_02_ArrayAndCollections\\Lab03_02_ArrayAndCollections.csproj|c:\\users\\student\\source\\repos\\lab03_02_arrayandcollections\\lab03_02_arrayandcollections\\trainingid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3FA429B-81E0-431C-AE1A-25A44063E6AD}|Lab03_02_ArrayAndCollections\\Lab03_02_ArrayAndCollections.csproj|solutionrelative:lab03_02_arrayandcollections\\trainingid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3FA429B-81E0-431C-AE1A-25A44063E6AD}|Lab03_02_ArrayAndCollections\\Lab03_02_ArrayAndCollections.csproj|c:\\users\\student\\source\\repos\\lab03_02_arrayandcollections\\lab03_02_arrayandcollections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3FA429B-81E0-431C-AE1A-25A44063E6AD}|Lab03_02_ArrayAndCollections\\Lab03_02_ArrayAndCollections.csproj|solutionrelative:lab03_02_arrayandcollections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainingID.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab03_02_ArrayAndCollections\\Lab03_02_ArrayAndCollections\\TrainingID.cs",
+              "RelativeDocumentMoniker": "Lab03_02_ArrayAndCollections\\TrainingID.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab03_02_ArrayAndCollections\\Lab03_02_ArrayAndCollections\\TrainingID.cs",
+              "RelativeToolTip": "Lab03_02_ArrayAndCollections\\TrainingID.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:32:19.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab03_02_ArrayAndCollections\\Lab03_02_ArrayAndCollections\\Program.cs",
+              "RelativeDocumentMoniker": "Lab03_02_ArrayAndCollections\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab03_02_ArrayAndCollections\\Lab03_02_ArrayAndCollections\\Program.cs",
+              "RelativeToolTip": "Lab03_02_ArrayAndCollections\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAD4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:03:59.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\bin\Debug\net9.0\Lab03_01_GenericTypes.exe
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\bin\Debug\net9.0\Lab03_01_GenericTypes.deps.json
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\bin\Debug\net9.0\Lab03_01_GenericTypes.runtimeconfig.json
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\bin\Debug\net9.0\Lab03_01_GenericTypes.dll
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\bin\Debug\net9.0\Lab03_01_GenericTypes.pdb
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\obj\Debug\net9.0\Lab03_01_GenericTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\obj\Debug\net9.0\Lab03_01_GenericTypes.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\obj\Debug\net9.0\Lab03_01_GenericTypes.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\obj\Debug\net9.0\Lab03_01_GenericTypes.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\obj\Debug\net9.0\Lab03_01_GenericTypes.dll
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\obj\Debug\net9.0\refint\Lab03_01_GenericTypes.dll
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\obj\Debug\net9.0\Lab03_01_GenericTypes.pdb
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\obj\Debug\net9.0\Lab03_01_GenericTypes.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab03_01_GenericTypes\Lab03_01_GenericTypes\obj\Debug\net9.0\ref\Lab03_01_GenericTypes.dll

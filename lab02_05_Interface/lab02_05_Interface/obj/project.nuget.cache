@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "LedUdAiIuzU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\lab02_05_Interface.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Student\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.304\\microsoft.net.sdk.compilers.toolset.9.0.304.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\bin\Debug\net8.0\Lab_07_02_AnonymousMethods.exe
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\bin\Debug\net8.0\Lab_07_02_AnonymousMethods.deps.json
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\bin\Debug\net8.0\Lab_07_02_AnonymousMethods.runtimeconfig.json
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\bin\Debug\net8.0\Lab_07_02_AnonymousMethods.dll
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\bin\Debug\net8.0\Lab_07_02_AnonymousMethods.pdb
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\obj\Debug\net8.0\Lab_07_02_AnonymousMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\obj\Debug\net8.0\Lab_07_02_AnonymousMethods.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\obj\Debug\net8.0\Lab_07_02_AnonymousMethods.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\obj\Debug\net8.0\Lab_07_02_AnonymousMethods.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\obj\Debug\net8.0\Lab_07_02_AnonymousMethods.dll
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\obj\Debug\net8.0\refint\Lab_07_02_AnonymousMethods.dll
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\obj\Debug\net8.0\Lab_07_02_AnonymousMethods.pdb
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\obj\Debug\net8.0\Lab_07_02_AnonymousMethods.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab_07_02_AnonymousMethods\Lab_07_02_AnonymousMethods\obj\Debug\net8.0\ref\Lab_07_02_AnonymousMethods.dll

@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\obj\Debug\net8.0\Lab08_01_PatternMatching.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\obj\Debug\net8.0\Lab08_01_PatternMatching.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\obj\Debug\net8.0\Lab08_01_PatternMatching.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\obj\Debug\net8.0\Lab08_01_PatternMatching.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\bin\Debug\net8.0\Lab08_01_PatternMatching.exe
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\bin\Debug\net8.0\Lab08_01_PatternMatching.deps.json
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\bin\Debug\net8.0\Lab08_01_PatternMatching.runtimeconfig.json
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\bin\Debug\net8.0\Lab08_01_PatternMatching.dll
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\bin\Debug\net8.0\Lab08_01_PatternMatching.pdb
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\obj\Debug\net8.0\Lab08_01_PatternMatching.dll
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\obj\Debug\net8.0\refint\Lab08_01_PatternMatching.dll
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\obj\Debug\net8.0\Lab08_01_PatternMatching.pdb
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\obj\Debug\net8.0\Lab08_01_PatternMatching.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab08_01_PatternMatching\Lab08_01_PatternMatching\obj\Debug\net8.0\ref\Lab08_01_PatternMatching.dll

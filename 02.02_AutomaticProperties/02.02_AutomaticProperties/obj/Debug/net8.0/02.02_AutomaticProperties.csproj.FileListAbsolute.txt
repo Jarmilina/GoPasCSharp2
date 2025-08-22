@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\bin\Debug\net8.0\02.02_AutomaticProperties.exe
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\bin\Debug\net8.0\02.02_AutomaticProperties.deps.json
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\bin\Debug\net8.0\02.02_AutomaticProperties.runtimeconfig.json
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\bin\Debug\net8.0\02.02_AutomaticProperties.dll
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\bin\Debug\net8.0\02.02_AutomaticProperties.pdb
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\obj\Debug\net8.0\02.02_AutomaticProperties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\obj\Debug\net8.0\02.02_AutomaticProperties.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\obj\Debug\net8.0\02.02_AutomaticProperties.AssemblyInfo.cs
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\obj\Debug\net8.0\02.02_AutomaticProperties.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\obj\Debug\net8.0\02.02_AutomaticProperties.dll
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\obj\Debug\net8.0\refint\02.02_AutomaticProperties.dll
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\obj\Debug\net8.0\02.02_AutomaticProperties.pdb
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\obj\Debug\net8.0\02.02_AutomaticProperties.genruntimeconfig.cache
+C:\Users\Student\source\repos\02.02_AutomaticProperties\02.02_AutomaticProperties\obj\Debug\net8.0\ref\02.02_AutomaticProperties.dll

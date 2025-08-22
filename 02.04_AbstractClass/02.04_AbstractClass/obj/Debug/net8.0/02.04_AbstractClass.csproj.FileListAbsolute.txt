@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\obj\Debug\net8.0\02.04_AbstractClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\obj\Debug\net8.0\02.04_AbstractClass.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\obj\Debug\net8.0\02.04_AbstractClass.AssemblyInfo.cs
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\obj\Debug\net8.0\02.04_AbstractClass.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\bin\Debug\net8.0\02.04_AbstractClass.exe
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\bin\Debug\net8.0\02.04_AbstractClass.deps.json
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\bin\Debug\net8.0\02.04_AbstractClass.runtimeconfig.json
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\bin\Debug\net8.0\02.04_AbstractClass.dll
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\bin\Debug\net8.0\02.04_AbstractClass.pdb
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\obj\Debug\net8.0\02.04_AbstractClass.dll
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\obj\Debug\net8.0\refint\02.04_AbstractClass.dll
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\obj\Debug\net8.0\02.04_AbstractClass.pdb
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\obj\Debug\net8.0\02.04_AbstractClass.genruntimeconfig.cache
+C:\Users\Student\source\repos\02.04_AbstractClass\02.04_AbstractClass\obj\Debug\net8.0\ref\02.04_AbstractClass.dll

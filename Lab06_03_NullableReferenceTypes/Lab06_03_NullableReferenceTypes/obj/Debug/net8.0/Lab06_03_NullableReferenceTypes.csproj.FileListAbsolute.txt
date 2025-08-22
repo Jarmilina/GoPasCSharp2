@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\bin\Debug\net8.0\Lab06_03_NullableReferenceTypes.exe
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\bin\Debug\net8.0\Lab06_03_NullableReferenceTypes.deps.json
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\bin\Debug\net8.0\Lab06_03_NullableReferenceTypes.runtimeconfig.json
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\bin\Debug\net8.0\Lab06_03_NullableReferenceTypes.dll
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\bin\Debug\net8.0\Lab06_03_NullableReferenceTypes.pdb
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\obj\Debug\net8.0\Lab06_03_NullableReferenceTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\obj\Debug\net8.0\Lab06_03_NullableReferenceTypes.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\obj\Debug\net8.0\Lab06_03_NullableReferenceTypes.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\obj\Debug\net8.0\Lab06_03_NullableReferenceTypes.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\obj\Debug\net8.0\Lab06_03_NullableReferenceTypes.dll
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\obj\Debug\net8.0\refint\Lab06_03_NullableReferenceTypes.dll
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\obj\Debug\net8.0\Lab06_03_NullableReferenceTypes.pdb
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\obj\Debug\net8.0\Lab06_03_NullableReferenceTypes.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes\obj\Debug\net8.0\ref\Lab06_03_NullableReferenceTypes.dll

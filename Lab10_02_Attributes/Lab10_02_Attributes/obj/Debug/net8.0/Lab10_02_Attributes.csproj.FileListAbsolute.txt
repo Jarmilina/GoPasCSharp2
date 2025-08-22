@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\bin\Debug\net8.0\Lab10_02_Attributes.exe
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\bin\Debug\net8.0\Lab10_02_Attributes.deps.json
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\bin\Debug\net8.0\Lab10_02_Attributes.runtimeconfig.json
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\bin\Debug\net8.0\Lab10_02_Attributes.dll
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\bin\Debug\net8.0\Lab10_02_Attributes.pdb
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\obj\Debug\net8.0\Lab10_02_Attributes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\obj\Debug\net8.0\Lab10_02_Attributes.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\obj\Debug\net8.0\Lab10_02_Attributes.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\obj\Debug\net8.0\Lab10_02_Attributes.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\obj\Debug\net8.0\Lab10_02_Attributes.dll
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\obj\Debug\net8.0\refint\Lab10_02_Attributes.dll
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\obj\Debug\net8.0\Lab10_02_Attributes.pdb
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\obj\Debug\net8.0\Lab10_02_Attributes.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab10_02_Attributes\Lab10_02_Attributes\obj\Debug\net8.0\ref\Lab10_02_Attributes.dll

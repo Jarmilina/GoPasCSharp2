@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\obj\Debug\net8.0\Lab06_04_Tuples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\obj\Debug\net8.0\Lab06_04_Tuples.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\obj\Debug\net8.0\Lab06_04_Tuples.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\obj\Debug\net8.0\Lab06_04_Tuples.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\bin\Debug\net8.0\Lab06_04_Tuples.exe
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\bin\Debug\net8.0\Lab06_04_Tuples.deps.json
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\bin\Debug\net8.0\Lab06_04_Tuples.runtimeconfig.json
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\bin\Debug\net8.0\Lab06_04_Tuples.dll
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\bin\Debug\net8.0\Lab06_04_Tuples.pdb
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\obj\Debug\net8.0\Lab06_04_Tuples.dll
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\obj\Debug\net8.0\refint\Lab06_04_Tuples.dll
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\obj\Debug\net8.0\Lab06_04_Tuples.pdb
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\obj\Debug\net8.0\Lab06_04_Tuples.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab06_04_Tuples\Lab06_04_Tuples\obj\Debug\net8.0\ref\Lab06_04_Tuples.dll

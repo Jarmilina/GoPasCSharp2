@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "lab02_05_Interface/1.0.0": {
+        "runtime": {
+          "lab02_05_Interface.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "lab02_05_Interface/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

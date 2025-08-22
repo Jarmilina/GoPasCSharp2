@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_03_NullableReferenceTypes", "Lab06_03_NullableReferenceTypes\Lab06_03_NullableReferenceTypes.csproj", "{033E1F7A-42E8-4728-A726-D673995B59D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{033E1F7A-42E8-4728-A726-D673995B59D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{033E1F7A-42E8-4728-A726-D673995B59D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{033E1F7A-42E8-4728-A726-D673995B59D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{033E1F7A-42E8-4728-A726-D673995B59D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF46208D-4153-49C0-BAB4-0F4C70A052D6}
+	EndGlobalSection
+EndGlobal

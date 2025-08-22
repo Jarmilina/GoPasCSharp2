@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\bin\Debug\net8.0\Lab06_07_ExtensionMethods.exe
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\bin\Debug\net8.0\Lab06_07_ExtensionMethods.deps.json
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\bin\Debug\net8.0\Lab06_07_ExtensionMethods.runtimeconfig.json
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\bin\Debug\net8.0\Lab06_07_ExtensionMethods.dll
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\bin\Debug\net8.0\Lab06_07_ExtensionMethods.pdb
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\obj\Debug\net8.0\Lab06_07_ExtensionMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\obj\Debug\net8.0\Lab06_07_ExtensionMethods.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\obj\Debug\net8.0\Lab06_07_ExtensionMethods.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\obj\Debug\net8.0\Lab06_07_ExtensionMethods.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\obj\Debug\net8.0\Lab06_07_ExtensionMethods.dll
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\obj\Debug\net8.0\refint\Lab06_07_ExtensionMethods.dll
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\obj\Debug\net8.0\Lab06_07_ExtensionMethods.pdb
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\obj\Debug\net8.0\Lab06_07_ExtensionMethods.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab06_07_ExtensionMethods\Lab06_07_ExtensionMethods\obj\Debug\net8.0\ref\Lab06_07_ExtensionMethods.dll

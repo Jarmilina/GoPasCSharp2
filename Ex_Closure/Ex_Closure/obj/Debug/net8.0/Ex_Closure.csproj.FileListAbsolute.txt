@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\obj\Debug\net8.0\Ex_Closure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\obj\Debug\net8.0\Ex_Closure.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\obj\Debug\net8.0\Ex_Closure.AssemblyInfo.cs
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\obj\Debug\net8.0\Ex_Closure.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\bin\Debug\net8.0\Ex_Closure.exe
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\bin\Debug\net8.0\Ex_Closure.deps.json
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\bin\Debug\net8.0\Ex_Closure.runtimeconfig.json
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\bin\Debug\net8.0\Ex_Closure.dll
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\bin\Debug\net8.0\Ex_Closure.pdb
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\obj\Debug\net8.0\Ex_Closure.dll
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\obj\Debug\net8.0\refint\Ex_Closure.dll
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\obj\Debug\net8.0\Ex_Closure.pdb
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\obj\Debug\net8.0\Ex_Closure.genruntimeconfig.cache
+C:\Users\Student\source\repos\Ex_Closure\Ex_Closure\obj\Debug\net8.0\ref\Ex_Closure.dll

@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\Lab09_01_Records\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5354DC-5B36-4DBD-B4E5-ED9C661CC036}|Lab09_01_Records\\Lab09_01_Records.csproj|c:\\users\\student\\source\\repos\\lab09_01_records\\lab09_01_records\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE5354DC-5B36-4DBD-B4E5-ED9C661CC036}|Lab09_01_Records\\Lab09_01_Records.csproj|solutionrelative:lab09_01_records\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5354DC-5B36-4DBD-B4E5-ED9C661CC036}|Lab09_01_Records\\Lab09_01_Records.csproj|c:\\users\\student\\source\\repos\\lab09_01_records\\lab09_01_records\\name\\dwedew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE5354DC-5B36-4DBD-B4E5-ED9C661CC036}|Lab09_01_Records\\Lab09_01_Records.csproj|solutionrelative:lab09_01_records\\name\\dwedew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5354DC-5B36-4DBD-B4E5-ED9C661CC036}|Lab09_01_Records\\Lab09_01_Records.csproj|c:\\users\\student\\source\\repos\\lab09_01_records\\lab09_01_records\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE5354DC-5B36-4DBD-B4E5-ED9C661CC036}|Lab09_01_Records\\Lab09_01_Records.csproj|solutionrelative:lab09_01_records\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dwedew.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab09_01_Records\\Lab09_01_Records\\name\\dwedew.cs",
+              "RelativeDocumentMoniker": "Lab09_01_Records\\name\\dwedew.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab09_01_Records\\Lab09_01_Records\\name\\dwedew.cs",
+              "RelativeToolTip": "Lab09_01_Records\\name\\dwedew.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:32:34.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab09_01_Records\\Lab09_01_Records\\Class.cs",
+              "RelativeDocumentMoniker": "Lab09_01_Records\\Class.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab09_01_Records\\Lab09_01_Records\\Class.cs",
+              "RelativeToolTip": "Lab09_01_Records\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:26:57.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab09_01_Records\\Lab09_01_Records\\Program.cs",
+              "RelativeDocumentMoniker": "Lab09_01_Records\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab09_01_Records\\Lab09_01_Records\\Program.cs",
+              "RelativeToolTip": "Lab09_01_Records\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:42:36.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

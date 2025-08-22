@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\bin\Debug\net9.0\Lab03_02_ArrayAndCollections.exe
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\bin\Debug\net9.0\Lab03_02_ArrayAndCollections.deps.json
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\bin\Debug\net9.0\Lab03_02_ArrayAndCollections.runtimeconfig.json
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\bin\Debug\net9.0\Lab03_02_ArrayAndCollections.dll
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\bin\Debug\net9.0\Lab03_02_ArrayAndCollections.pdb
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\obj\Debug\net9.0\Lab03_02_ArrayAndCollections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\obj\Debug\net9.0\Lab03_02_ArrayAndCollections.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\obj\Debug\net9.0\Lab03_02_ArrayAndCollections.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\obj\Debug\net9.0\Lab03_02_ArrayAndCollections.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\obj\Debug\net9.0\Lab03_02_ArrayAndCollections.dll
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\obj\Debug\net9.0\refint\Lab03_02_ArrayAndCollections.dll
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\obj\Debug\net9.0\Lab03_02_ArrayAndCollections.pdb
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\obj\Debug\net9.0\Lab03_02_ArrayAndCollections.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab03_02_ArrayAndCollections\Lab03_02_ArrayAndCollections\obj\Debug\net9.0\ref\Lab03_02_ArrayAndCollections.dll

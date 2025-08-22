@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\obj\Debug\net8.0\FileDownloaderCallBack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\obj\Debug\net8.0\FileDownloaderCallBack.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\obj\Debug\net8.0\FileDownloaderCallBack.AssemblyInfo.cs
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\obj\Debug\net8.0\FileDownloaderCallBack.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\bin\Debug\net8.0\FileDownloaderCallBack.exe
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\bin\Debug\net8.0\FileDownloaderCallBack.deps.json
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\bin\Debug\net8.0\FileDownloaderCallBack.runtimeconfig.json
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\bin\Debug\net8.0\FileDownloaderCallBack.dll
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\bin\Debug\net8.0\FileDownloaderCallBack.pdb
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\obj\Debug\net8.0\FileDownloaderCallBack.dll
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\obj\Debug\net8.0\refint\FileDownloaderCallBack.dll
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\obj\Debug\net8.0\FileDownloaderCallBack.pdb
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\obj\Debug\net8.0\FileDownloaderCallBack.genruntimeconfig.cache
+C:\Users\Student\source\repos\FileDownloaderCallBack\FileDownloaderCallBack\obj\Debug\net8.0\ref\FileDownloaderCallBack.dll

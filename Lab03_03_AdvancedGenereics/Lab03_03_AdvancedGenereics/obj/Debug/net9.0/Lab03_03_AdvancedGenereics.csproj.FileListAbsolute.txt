@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\bin\Debug\net9.0\Lab03_03_AdvancedGenereics.exe
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\bin\Debug\net9.0\Lab03_03_AdvancedGenereics.deps.json
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\bin\Debug\net9.0\Lab03_03_AdvancedGenereics.runtimeconfig.json
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\bin\Debug\net9.0\Lab03_03_AdvancedGenereics.dll
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\bin\Debug\net9.0\Lab03_03_AdvancedGenereics.pdb
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\obj\Debug\net9.0\Lab03_03_AdvancedGenereics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\obj\Debug\net9.0\Lab03_03_AdvancedGenereics.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\obj\Debug\net9.0\Lab03_03_AdvancedGenereics.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\obj\Debug\net9.0\Lab03_03_AdvancedGenereics.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\obj\Debug\net9.0\Lab03_03_AdvancedGenereics.dll
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\obj\Debug\net9.0\refint\Lab03_03_AdvancedGenereics.dll
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\obj\Debug\net9.0\Lab03_03_AdvancedGenereics.pdb
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\obj\Debug\net9.0\Lab03_03_AdvancedGenereics.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab03_03_AdvancedGenereics\Lab03_03_AdvancedGenereics\obj\Debug\net9.0\ref\Lab03_03_AdvancedGenereics.dll

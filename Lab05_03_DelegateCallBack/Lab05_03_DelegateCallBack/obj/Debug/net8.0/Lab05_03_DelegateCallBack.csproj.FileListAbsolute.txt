@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\bin\Debug\net8.0\Lab05_03_DelegateCallBack.exe
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\bin\Debug\net8.0\Lab05_03_DelegateCallBack.deps.json
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\bin\Debug\net8.0\Lab05_03_DelegateCallBack.runtimeconfig.json
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\bin\Debug\net8.0\Lab05_03_DelegateCallBack.dll
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\bin\Debug\net8.0\Lab05_03_DelegateCallBack.pdb
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\obj\Debug\net8.0\Lab05_03_DelegateCallBack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\obj\Debug\net8.0\Lab05_03_DelegateCallBack.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\obj\Debug\net8.0\Lab05_03_DelegateCallBack.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\obj\Debug\net8.0\Lab05_03_DelegateCallBack.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\obj\Debug\net8.0\Lab05_03_DelegateCallBack.dll
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\obj\Debug\net8.0\refint\Lab05_03_DelegateCallBack.dll
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\obj\Debug\net8.0\Lab05_03_DelegateCallBack.pdb
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\obj\Debug\net8.0\Lab05_03_DelegateCallBack.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack\obj\Debug\net8.0\ref\Lab05_03_DelegateCallBack.dll

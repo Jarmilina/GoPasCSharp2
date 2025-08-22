@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|c:\\users\\student\\source\\repos\\lab05_04_usingevents\\lab05_04_usingevents\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|solutionrelative:lab05_04_usingevents\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|c:\\users\\student\\source\\repos\\lab05_04_usingevents\\lab05_04_usingevents\\changedeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|solutionrelative:lab05_04_usingevents\\changedeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|c:\\users\\student\\source\\repos\\lab05_04_usingevents\\lab05_04_usingevents\\changedeventstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|solutionrelative:lab05_04_usingevents\\changedeventstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|c:\\users\\student\\source\\repos\\lab05_04_usingevents\\lab05_04_usingevents\\intlistwithchangedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|solutionrelative:lab05_04_usingevents\\intlistwithchangedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|c:\\users\\student\\source\\repos\\lab05_04_usingevents\\lab05_04_usingevents\\listwithchangedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{431D4264-2C34-4AB4-951B-EBE2783540ED}|Lab05_04_UsingEvents\\Lab05_04_UsingEvents.csproj|solutionrelative:lab05_04_usingevents\\listwithchangedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ListWithChangedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\ListWithChangedEvent.cs",
+              "RelativeDocumentMoniker": "Lab05_04_UsingEvents\\ListWithChangedEvent.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\ListWithChangedEvent.cs",
+              "RelativeToolTip": "Lab05_04_UsingEvents\\ListWithChangedEvent.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAApwCcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:16:49.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChangedEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\ChangedEventArgs.cs",
+              "RelativeDocumentMoniker": "Lab05_04_UsingEvents\\ChangedEventArgs.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\ChangedEventArgs.cs",
+              "RelativeToolTip": "Lab05_04_UsingEvents\\ChangedEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:06:38.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChangedEventState.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\ChangedEventState.cs",
+              "RelativeDocumentMoniker": "Lab05_04_UsingEvents\\ChangedEventState.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\ChangedEventState.cs",
+              "RelativeToolTip": "Lab05_04_UsingEvents\\ChangedEventState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:06:04.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IntListWithChangedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\IntListWithChangedEvent.cs",
+              "RelativeDocumentMoniker": "Lab05_04_UsingEvents\\IntListWithChangedEvent.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\IntListWithChangedEvent.cs",
+              "RelativeToolTip": "Lab05_04_UsingEvents\\IntListWithChangedEvent.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T12:35:32.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\Program.cs",
+              "RelativeDocumentMoniker": "Lab05_04_UsingEvents\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab05_04_UsingEvents\\Lab05_04_UsingEvents\\Program.cs",
+              "RelativeToolTip": "Lab05_04_UsingEvents\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwC4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T12:33:49.568Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

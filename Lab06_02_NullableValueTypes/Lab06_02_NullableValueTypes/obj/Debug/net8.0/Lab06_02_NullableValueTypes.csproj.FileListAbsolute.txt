@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\bin\Debug\net8.0\Lab06_02_NullableValueTypes.exe
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\bin\Debug\net8.0\Lab06_02_NullableValueTypes.deps.json
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\bin\Debug\net8.0\Lab06_02_NullableValueTypes.runtimeconfig.json
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\bin\Debug\net8.0\Lab06_02_NullableValueTypes.dll
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\bin\Debug\net8.0\Lab06_02_NullableValueTypes.pdb
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\obj\Debug\net8.0\Lab06_02_NullableValueTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\obj\Debug\net8.0\Lab06_02_NullableValueTypes.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\obj\Debug\net8.0\Lab06_02_NullableValueTypes.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\obj\Debug\net8.0\Lab06_02_NullableValueTypes.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\obj\Debug\net8.0\Lab06_02_NullableValueTypes.dll
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\obj\Debug\net8.0\refint\Lab06_02_NullableValueTypes.dll
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\obj\Debug\net8.0\Lab06_02_NullableValueTypes.pdb
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\obj\Debug\net8.0\Lab06_02_NullableValueTypes.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab06_02_NullableValueTypes\Lab06_02_NullableValueTypes\obj\Debug\net8.0\ref\Lab06_02_NullableValueTypes.dll

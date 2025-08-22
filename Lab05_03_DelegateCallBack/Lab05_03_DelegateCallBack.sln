@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab05_03_DelegateCallBack", "Lab05_03_DelegateCallBack\Lab05_03_DelegateCallBack.csproj", "{274EF60F-17C2-417B-9B81-B32403D12838}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{274EF60F-17C2-417B-9B81-B32403D12838}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{274EF60F-17C2-417B-9B81-B32403D12838}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{274EF60F-17C2-417B-9B81-B32403D12838}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{274EF60F-17C2-417B-9B81-B32403D12838}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3ABA564F-ED55-442D-AA43-C7B6BF11B400}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\bin\Debug\net8.0\Lab10_01_PreprocessorDirectives.exe
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\bin\Debug\net8.0\Lab10_01_PreprocessorDirectives.deps.json
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\bin\Debug\net8.0\Lab10_01_PreprocessorDirectives.runtimeconfig.json
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\bin\Debug\net8.0\Lab10_01_PreprocessorDirectives.dll
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\bin\Debug\net8.0\Lab10_01_PreprocessorDirectives.pdb
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\obj\Debug\net8.0\Lab10_01_PreprocessorDirectives.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\obj\Debug\net8.0\Lab10_01_PreprocessorDirectives.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\obj\Debug\net8.0\Lab10_01_PreprocessorDirectives.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\obj\Debug\net8.0\Lab10_01_PreprocessorDirectives.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\obj\Debug\net8.0\Lab10_01_PreprocessorDirectives.dll
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\obj\Debug\net8.0\refint\Lab10_01_PreprocessorDirectives.dll
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\obj\Debug\net8.0\Lab10_01_PreprocessorDirectives.pdb
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\obj\Debug\net8.0\Lab10_01_PreprocessorDirectives.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab10_01_PreprocessorDirectives\Lab10_01_PreprocessorDirectives\obj\Debug\net8.0\ref\Lab10_01_PreprocessorDirectives.dll

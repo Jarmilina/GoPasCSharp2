@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\obj\Debug\net8.0\02.03_VirtualMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\obj\Debug\net8.0\02.03_VirtualMethods.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\obj\Debug\net8.0\02.03_VirtualMethods.AssemblyInfo.cs
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\obj\Debug\net8.0\02.03_VirtualMethods.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\bin\Debug\net8.0\02.03_VirtualMethods.exe
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\bin\Debug\net8.0\02.03_VirtualMethods.deps.json
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\bin\Debug\net8.0\02.03_VirtualMethods.runtimeconfig.json
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\bin\Debug\net8.0\02.03_VirtualMethods.dll
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\bin\Debug\net8.0\02.03_VirtualMethods.pdb
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\obj\Debug\net8.0\02.03_VirtualMethods.dll
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\obj\Debug\net8.0\refint\02.03_VirtualMethods.dll
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\obj\Debug\net8.0\02.03_VirtualMethods.pdb
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\obj\Debug\net8.0\02.03_VirtualMethods.genruntimeconfig.cache
+C:\Users\Student\source\repos\02.03_VirtualMethods\02.03_VirtualMethods\obj\Debug\net8.0\ref\02.03_VirtualMethods.dll

@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\bin\Debug\net8.0\Lab07_03_Linq.exe
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\bin\Debug\net8.0\Lab07_03_Linq.deps.json
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\bin\Debug\net8.0\Lab07_03_Linq.runtimeconfig.json
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\bin\Debug\net8.0\Lab07_03_Linq.dll
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\bin\Debug\net8.0\Lab07_03_Linq.pdb
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\obj\Debug\net8.0\Lab07_03_Linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\obj\Debug\net8.0\Lab07_03_Linq.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\obj\Debug\net8.0\Lab07_03_Linq.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\obj\Debug\net8.0\Lab07_03_Linq.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\obj\Debug\net8.0\Lab07_03_Linq.dll
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\obj\Debug\net8.0\refint\Lab07_03_Linq.dll
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\obj\Debug\net8.0\Lab07_03_Linq.pdb
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\obj\Debug\net8.0\Lab07_03_Linq.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab07_03_Linq\Lab07_03_Linq\obj\Debug\net8.0\ref\Lab07_03_Linq.dll

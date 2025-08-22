@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|c:\\users\\student\\source\\repos\\lab06_07_extensionmethods\\lab06_07_extensionmethods\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|solutionrelative:lab06_07_extensionmethods\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|c:\\users\\student\\source\\repos\\lab06_07_extensionmethods\\lab06_07_extensionmethods\\extendedstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|solutionrelative:lab06_07_extensionmethods\\extendedstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|c:\\users\\student\\source\\repos\\lab06_07_extensionmethods\\lab06_07_extensionmethods\\gopas.classextensionmethods\\methodextender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|solutionrelative:lab06_07_extensionmethods\\gopas.classextensionmethods\\methodextender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|c:\\users\\student\\source\\repos\\lab06_07_extensionmethods\\lab06_07_extensionmethods\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|solutionrelative:lab06_07_extensionmethods\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|c:\\users\\student\\source\\repos\\lab06_07_extensionmethods\\lab06_07_extensionmethods\\classextensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{462F6ACD-5DF3-462D-8C27-34A190C0329D}|Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods.csproj|solutionrelative:lab06_07_extensionmethods\\classextensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\Employee.cs",
+              "RelativeDocumentMoniker": "Lab06_07_ExtensionMethods\\Employee.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\Employee.cs",
+              "RelativeToolTip": "Lab06_07_ExtensionMethods\\Employee.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:39:09.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MethodExtender.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\Gopas.ClassExtensionMethods\\MethodExtender.cs",
+              "RelativeDocumentMoniker": "Lab06_07_ExtensionMethods\\Gopas.ClassExtensionMethods\\MethodExtender.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\Gopas.ClassExtensionMethods\\MethodExtender.cs",
+              "RelativeToolTip": "Lab06_07_ExtensionMethods\\Gopas.ClassExtensionMethods\\MethodExtender.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:34:00.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClassExtensionMethods.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\ClassExtensionMethods.cs",
+              "RelativeDocumentMoniker": "Lab06_07_ExtensionMethods\\ClassExtensionMethods.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\ClassExtensionMethods.cs",
+              "RelativeToolTip": "Lab06_07_ExtensionMethods\\ClassExtensionMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:32:54.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExtendedString.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\ExtendedString.cs",
+              "RelativeDocumentMoniker": "Lab06_07_ExtensionMethods\\ExtendedString.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\ExtendedString.cs",
+              "RelativeToolTip": "Lab06_07_ExtensionMethods\\ExtendedString.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:30:18.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\Program.cs",
+              "RelativeDocumentMoniker": "Lab06_07_ExtensionMethods\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_07_ExtensionMethods\\Lab06_07_ExtensionMethods\\Program.cs",
+              "RelativeToolTip": "Lab06_07_ExtensionMethods\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:20:22.542Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

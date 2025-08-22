@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "zbmCxn3TDyk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Student\\source\\repos\\Lab10_02_Attributes\\Lab10_02_Attributes\\Lab10_02_Attributes.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Student\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.304\\microsoft.net.sdk.compilers.toolset.9.0.304.nupkg.sha512"
+  ],
+  "logs": []
+}

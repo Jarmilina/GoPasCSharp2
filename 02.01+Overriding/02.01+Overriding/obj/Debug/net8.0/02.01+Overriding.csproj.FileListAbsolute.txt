@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\bin\Debug\net8.0\02.01+Overriding.exe
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\bin\Debug\net8.0\02.01+Overriding.deps.json
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\bin\Debug\net8.0\02.01+Overriding.runtimeconfig.json
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\bin\Debug\net8.0\02.01+Overriding.dll
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\bin\Debug\net8.0\02.01+Overriding.pdb
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\obj\Debug\net8.0\02.01+Overriding.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\obj\Debug\net8.0\02.01+Overriding.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\obj\Debug\net8.0\02.01+Overriding.AssemblyInfo.cs
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\obj\Debug\net8.0\02.01+Overriding.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\obj\Debug\net8.0\02.01+Overriding.dll
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\obj\Debug\net8.0\refint\02.01+Overriding.dll
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\obj\Debug\net8.0\02.01+Overriding.pdb
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\obj\Debug\net8.0\02.01+Overriding.genruntimeconfig.cache
+C:\Users\Student\source\repos\02.01+Overriding\02.01+Overriding\obj\Debug\net8.0\ref\02.01+Overriding.dll

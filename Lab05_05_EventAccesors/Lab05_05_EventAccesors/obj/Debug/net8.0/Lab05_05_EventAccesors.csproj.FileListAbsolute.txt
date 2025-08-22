@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\bin\Debug\net8.0\Lab05_05_EventAccesors.exe
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\bin\Debug\net8.0\Lab05_05_EventAccesors.deps.json
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\bin\Debug\net8.0\Lab05_05_EventAccesors.runtimeconfig.json
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\bin\Debug\net8.0\Lab05_05_EventAccesors.dll
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\bin\Debug\net8.0\Lab05_05_EventAccesors.pdb
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\obj\Debug\net8.0\Lab05_05_EventAccesors.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\obj\Debug\net8.0\Lab05_05_EventAccesors.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\obj\Debug\net8.0\Lab05_05_EventAccesors.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\obj\Debug\net8.0\Lab05_05_EventAccesors.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\obj\Debug\net8.0\Lab05_05_EventAccesors.dll
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\obj\Debug\net8.0\refint\Lab05_05_EventAccesors.dll
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\obj\Debug\net8.0\Lab05_05_EventAccesors.pdb
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\obj\Debug\net8.0\Lab05_05_EventAccesors.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab05_05_EventAccesors\Lab05_05_EventAccesors\obj\Debug\net8.0\ref\Lab05_05_EventAccesors.dll

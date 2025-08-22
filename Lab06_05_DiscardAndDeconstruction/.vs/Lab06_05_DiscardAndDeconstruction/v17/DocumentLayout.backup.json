@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\Lab06_05_DiscardAndDeconstruction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1632C5B8-2F16-421D-923F-72F780B6A93D}|Lab06_05_DiscardAndDeconstruction\\Lab06_05_DiscardAndDeconstruction.csproj|c:\\users\\student\\source\\repos\\lab06_05_discardanddeconstruction\\lab06_05_discardanddeconstruction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1632C5B8-2F16-421D-923F-72F780B6A93D}|Lab06_05_DiscardAndDeconstruction\\Lab06_05_DiscardAndDeconstruction.csproj|solutionrelative:lab06_05_discardanddeconstruction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1632C5B8-2F16-421D-923F-72F780B6A93D}|Lab06_05_DiscardAndDeconstruction\\Lab06_05_DiscardAndDeconstruction.csproj|c:\\users\\student\\source\\repos\\lab06_05_discardanddeconstruction\\lab06_05_discardanddeconstruction\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1632C5B8-2F16-421D-923F-72F780B6A93D}|Lab06_05_DiscardAndDeconstruction\\Lab06_05_DiscardAndDeconstruction.csproj|solutionrelative:lab06_05_discardanddeconstruction\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_05_DiscardAndDeconstruction\\Lab06_05_DiscardAndDeconstruction\\Rectangle.cs",
+              "RelativeDocumentMoniker": "Lab06_05_DiscardAndDeconstruction\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_05_DiscardAndDeconstruction\\Lab06_05_DiscardAndDeconstruction\\Rectangle.cs",
+              "RelativeToolTip": "Lab06_05_DiscardAndDeconstruction\\Rectangle.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwC4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T09:26:33.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_05_DiscardAndDeconstruction\\Lab06_05_DiscardAndDeconstruction\\Program.cs",
+              "RelativeDocumentMoniker": "Lab06_05_DiscardAndDeconstruction\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_05_DiscardAndDeconstruction\\Lab06_05_DiscardAndDeconstruction\\Program.cs*",
+              "RelativeToolTip": "Lab06_05_DiscardAndDeconstruction\\Program.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T09:24:43.455Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

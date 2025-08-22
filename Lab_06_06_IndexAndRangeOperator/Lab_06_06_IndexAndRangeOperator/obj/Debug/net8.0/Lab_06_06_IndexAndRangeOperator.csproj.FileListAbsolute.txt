@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\bin\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.exe
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\bin\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.deps.json
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\bin\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.runtimeconfig.json
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\bin\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.dll
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\bin\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.pdb
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\obj\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\obj\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\obj\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\obj\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\obj\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.dll
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\obj\Debug\net8.0\refint\Lab_06_06_IndexAndRangeOperator.dll
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\obj\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.pdb
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\obj\Debug\net8.0\Lab_06_06_IndexAndRangeOperator.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab_06_06_IndexAndRangeOperator\Lab_06_06_IndexAndRangeOperator\obj\Debug\net8.0\ref\Lab_06_06_IndexAndRangeOperator.dll

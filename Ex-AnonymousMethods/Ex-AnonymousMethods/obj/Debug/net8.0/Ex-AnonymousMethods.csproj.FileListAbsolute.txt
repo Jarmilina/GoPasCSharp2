@@ -1,0 +1,4 @@
+C:\Users\Student\source\repos\Ex-AnonymousMethods\Ex-AnonymousMethods\obj\Debug\net8.0\Ex-AnonymousMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Ex-AnonymousMethods\Ex-AnonymousMethods\obj\Debug\net8.0\Ex-AnonymousMethods.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Ex-AnonymousMethods\Ex-AnonymousMethods\obj\Debug\net8.0\Ex-AnonymousMethods.AssemblyInfo.cs
+C:\Users\Student\source\repos\Ex-AnonymousMethods\Ex-AnonymousMethods\obj\Debug\net8.0\Ex-AnonymousMethods.csproj.CoreCompileInputs.cache

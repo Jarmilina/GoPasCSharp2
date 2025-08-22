@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\Lab07_03_Linq\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B91FD7E5-0740-4D31-9345-259EEADE386E}|Lab07_03_Linq\\Lab07_03_Linq.csproj|c:\\users\\student\\source\\repos\\lab07_03_linq\\lab07_03_linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B91FD7E5-0740-4D31-9345-259EEADE386E}|Lab07_03_Linq\\Lab07_03_Linq.csproj|solutionrelative:lab07_03_linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91FD7E5-0740-4D31-9345-259EEADE386E}|Lab07_03_Linq\\Lab07_03_Linq.csproj|c:\\users\\student\\source\\repos\\lab07_03_linq\\lab07_03_linq\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B91FD7E5-0740-4D31-9345-259EEADE386E}|Lab07_03_Linq\\Lab07_03_Linq.csproj|solutionrelative:lab07_03_linq\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91FD7E5-0740-4D31-9345-259EEADE386E}|Lab07_03_Linq\\Lab07_03_Linq.csproj|c:\\users\\student\\source\\repos\\lab07_03_linq\\lab07_03_linq\\lab07_03_linq.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B91FD7E5-0740-4D31-9345-259EEADE386E}|Lab07_03_Linq\\Lab07_03_Linq.csproj|solutionrelative:lab07_03_linq\\lab07_03_linq.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lab07_03_Linq",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab07_03_Linq\\Lab07_03_Linq\\Lab07_03_Linq.csproj",
+              "RelativeDocumentMoniker": "Lab07_03_Linq\\Lab07_03_Linq.csproj",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab07_03_Linq\\Lab07_03_Linq\\Lab07_03_Linq.csproj",
+              "RelativeToolTip": "Lab07_03_Linq\\Lab07_03_Linq.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T09:02:52.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Training.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab07_03_Linq\\Lab07_03_Linq\\Training.cs",
+              "RelativeDocumentMoniker": "Lab07_03_Linq\\Training.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab07_03_Linq\\Lab07_03_Linq\\Training.cs",
+              "RelativeToolTip": "Lab07_03_Linq\\Training.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T08:57:44.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab07_03_Linq\\Lab07_03_Linq\\Program.cs",
+              "RelativeDocumentMoniker": "Lab07_03_Linq\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab07_03_Linq\\Lab07_03_Linq\\Program.cs",
+              "RelativeToolTip": "Lab07_03_Linq\\Program.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAApwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T08:57:27.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

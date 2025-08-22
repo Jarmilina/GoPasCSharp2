@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\bin\Debug\net8.0\Lab09_01_Records.exe
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\bin\Debug\net8.0\Lab09_01_Records.deps.json
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\bin\Debug\net8.0\Lab09_01_Records.runtimeconfig.json
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\bin\Debug\net8.0\Lab09_01_Records.dll
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\bin\Debug\net8.0\Lab09_01_Records.pdb
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\obj\Debug\net8.0\Lab09_01_Records.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\obj\Debug\net8.0\Lab09_01_Records.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\obj\Debug\net8.0\Lab09_01_Records.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\obj\Debug\net8.0\Lab09_01_Records.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\obj\Debug\net8.0\Lab09_01_Records.dll
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\obj\Debug\net8.0\refint\Lab09_01_Records.dll
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\obj\Debug\net8.0\Lab09_01_Records.pdb
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\obj\Debug\net8.0\Lab09_01_Records.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab09_01_Records\Lab09_01_Records\obj\Debug\net8.0\ref\Lab09_01_Records.dll

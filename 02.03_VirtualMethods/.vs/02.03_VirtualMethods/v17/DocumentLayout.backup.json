@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|c:\\users\\student\\source\\repos\\02.03_virtualmethods\\02.03_virtualmethods\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|solutionrelative:02.03_virtualmethods\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|c:\\users\\student\\source\\repos\\02.03_virtualmethods\\02.03_virtualmethods\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|solutionrelative:02.03_virtualmethods\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|c:\\users\\student\\source\\repos\\02.03_virtualmethods\\02.03_virtualmethods\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|solutionrelative:02.03_virtualmethods\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|c:\\users\\student\\source\\repos\\02.03_virtualmethods\\02.03_virtualmethods\\virtualanimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|solutionrelative:02.03_virtualmethods\\virtualanimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|c:\\users\\student\\source\\repos\\02.03_virtualmethods\\02.03_virtualmethods\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5FFF20-EE40-44E8-B21B-FADDCF933B79}|02.03_VirtualMethods\\02.03_VirtualMethods.csproj|solutionrelative:02.03_virtualmethods\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VirtualAnimal.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\VirtualAnimal.cs",
+              "RelativeDocumentMoniker": "02.03_VirtualMethods\\VirtualAnimal.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\VirtualAnimal.cs",
+              "RelativeToolTip": "02.03_VirtualMethods\\VirtualAnimal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:47:54.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\Dog.cs",
+              "RelativeDocumentMoniker": "02.03_VirtualMethods\\Dog.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\Dog.cs*",
+              "RelativeToolTip": "02.03_VirtualMethods\\Dog.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:36:57.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cat.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\Cat.cs",
+              "RelativeDocumentMoniker": "02.03_VirtualMethods\\Cat.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\Cat.cs",
+              "RelativeToolTip": "02.03_VirtualMethods\\Cat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:36:48.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\Animal.cs",
+              "RelativeDocumentMoniker": "02.03_VirtualMethods\\Animal.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\Animal.cs",
+              "RelativeToolTip": "02.03_VirtualMethods\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:24:23.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\Program.cs",
+              "RelativeDocumentMoniker": "02.03_VirtualMethods\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\02.03_VirtualMethods\\02.03_VirtualMethods\\Program.cs",
+              "RelativeToolTip": "02.03_VirtualMethods\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:23:45.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

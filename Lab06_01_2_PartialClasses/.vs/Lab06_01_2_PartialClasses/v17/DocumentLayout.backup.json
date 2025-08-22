@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|c:\\users\\student\\source\\repos\\lab06_01_2_partialclasses\\lab06_01_2_partialclasses\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|solutionrelative:lab06_01_2_partialclasses\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|c:\\users\\student\\source\\repos\\lab06_01_2_partialclasses\\lab06_01_2_partialclasses\\genericplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|solutionrelative:lab06_01_2_partialclasses\\genericplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|c:\\users\\student\\source\\repos\\lab06_01_2_partialclasses\\lab06_01_2_partialclasses\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|solutionrelative:lab06_01_2_partialclasses\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|c:\\users\\student\\source\\repos\\lab06_01_2_partialclasses\\lab06_01_2_partialclasses\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|solutionrelative:lab06_01_2_partialclasses\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|c:\\users\\student\\source\\repos\\lab06_01_2_partialclasses\\lab06_01_2_partialclasses\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D71762B-CBB8-4F65-9667-7858FB8E9599}|Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses.csproj|solutionrelative:lab06_01_2_partialclasses\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenericPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\GenericPlayer.cs",
+              "RelativeDocumentMoniker": "Lab06_01_2_PartialClasses\\GenericPlayer.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\GenericPlayer.cs",
+              "RelativeToolTip": "Lab06_01_2_PartialClasses\\GenericPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T07:39:16.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\Player.cs",
+              "RelativeDocumentMoniker": "Lab06_01_2_PartialClasses\\Player.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\Player.cs",
+              "RelativeToolTip": "Lab06_01_2_PartialClasses\\Player.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAxwCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T07:37:02.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPlayable.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\IPlayable.cs",
+              "RelativeDocumentMoniker": "Lab06_01_2_PartialClasses\\IPlayable.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\IPlayable.cs",
+              "RelativeToolTip": "Lab06_01_2_PartialClasses\\IPlayable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T07:36:04.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\Employee.cs",
+              "RelativeDocumentMoniker": "Lab06_01_2_PartialClasses\\Employee.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\Employee.cs",
+              "RelativeToolTip": "Lab06_01_2_PartialClasses\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T07:32:36.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\Program.cs",
+              "RelativeDocumentMoniker": "Lab06_01_2_PartialClasses\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_01_2_PartialClasses\\Lab06_01_2_PartialClasses\\Program.cs",
+              "RelativeToolTip": "Lab06_01_2_PartialClasses\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T07:32:27.746Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

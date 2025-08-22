@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\bin\Debug\net9.0\Lab04_01_OperatorOverloading.exe
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\bin\Debug\net9.0\Lab04_01_OperatorOverloading.deps.json
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\bin\Debug\net9.0\Lab04_01_OperatorOverloading.runtimeconfig.json
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\bin\Debug\net9.0\Lab04_01_OperatorOverloading.dll
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\bin\Debug\net9.0\Lab04_01_OperatorOverloading.pdb
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\obj\Debug\net9.0\Lab04_01_OperatorOverloading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\obj\Debug\net9.0\Lab04_01_OperatorOverloading.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\obj\Debug\net9.0\Lab04_01_OperatorOverloading.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\obj\Debug\net9.0\Lab04_01_OperatorOverloading.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\obj\Debug\net9.0\Lab04_01_OperatorOverloading.dll
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\obj\Debug\net9.0\refint\Lab04_01_OperatorOverloading.dll
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\obj\Debug\net9.0\Lab04_01_OperatorOverloading.pdb
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\obj\Debug\net9.0\Lab04_01_OperatorOverloading.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab04_01_OperatorOverloading\Lab04_01_OperatorOverloading\obj\Debug\net9.0\ref\Lab04_01_OperatorOverloading.dll

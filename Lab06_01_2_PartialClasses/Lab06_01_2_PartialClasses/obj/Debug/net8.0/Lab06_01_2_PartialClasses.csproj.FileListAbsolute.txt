@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\obj\Debug\net8.0\Lab06_01_2_PartialClasses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\obj\Debug\net8.0\Lab06_01_2_PartialClasses.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\obj\Debug\net8.0\Lab06_01_2_PartialClasses.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\obj\Debug\net8.0\Lab06_01_2_PartialClasses.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\bin\Debug\net8.0\Lab06_01_2_PartialClasses.exe
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\bin\Debug\net8.0\Lab06_01_2_PartialClasses.deps.json
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\bin\Debug\net8.0\Lab06_01_2_PartialClasses.runtimeconfig.json
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\bin\Debug\net8.0\Lab06_01_2_PartialClasses.dll
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\bin\Debug\net8.0\Lab06_01_2_PartialClasses.pdb
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\obj\Debug\net8.0\Lab06_01_2_PartialClasses.dll
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\obj\Debug\net8.0\refint\Lab06_01_2_PartialClasses.dll
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\obj\Debug\net8.0\Lab06_01_2_PartialClasses.pdb
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\obj\Debug\net8.0\Lab06_01_2_PartialClasses.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab06_01_2_PartialClasses\Lab06_01_2_PartialClasses\obj\Debug\net8.0\ref\Lab06_01_2_PartialClasses.dll

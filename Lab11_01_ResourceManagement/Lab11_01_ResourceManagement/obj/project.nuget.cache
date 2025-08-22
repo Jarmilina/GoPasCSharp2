@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9yo4SWnFDi0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Student\\source\\repos\\Lab11_01_ResourceManagement\\Lab11_01_ResourceManagement\\Lab11_01_ResourceManagement.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Student\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.304\\microsoft.net.sdk.compilers.toolset.9.0.304.nupkg.sha512"
+  ],
+  "logs": []
+}

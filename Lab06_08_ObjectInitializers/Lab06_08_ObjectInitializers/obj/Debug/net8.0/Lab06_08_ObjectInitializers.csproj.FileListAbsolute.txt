@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\obj\Debug\net8.0\Lab06_08_ObjectInitializers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\obj\Debug\net8.0\Lab06_08_ObjectInitializers.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\obj\Debug\net8.0\Lab06_08_ObjectInitializers.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\obj\Debug\net8.0\Lab06_08_ObjectInitializers.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\bin\Debug\net8.0\Lab06_08_ObjectInitializers.exe
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\bin\Debug\net8.0\Lab06_08_ObjectInitializers.deps.json
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\bin\Debug\net8.0\Lab06_08_ObjectInitializers.runtimeconfig.json
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\bin\Debug\net8.0\Lab06_08_ObjectInitializers.dll
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\bin\Debug\net8.0\Lab06_08_ObjectInitializers.pdb
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\obj\Debug\net8.0\Lab06_08_ObjectInitializers.dll
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\obj\Debug\net8.0\refint\Lab06_08_ObjectInitializers.dll
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\obj\Debug\net8.0\Lab06_08_ObjectInitializers.pdb
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\obj\Debug\net8.0\Lab06_08_ObjectInitializers.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab06_08_ObjectInitializers\Lab06_08_ObjectInitializers\obj\Debug\net8.0\ref\Lab06_08_ObjectInitializers.dll

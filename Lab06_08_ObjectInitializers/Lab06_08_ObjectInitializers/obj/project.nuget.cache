@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "pzRj4ldq+Hw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Student\\source\\repos\\Lab06_08_ObjectInitializers\\Lab06_08_ObjectInitializers\\Lab06_08_ObjectInitializers.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Student\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.304\\microsoft.net.sdk.compilers.toolset.9.0.304.nupkg.sha512"
+  ],
+  "logs": []
+}

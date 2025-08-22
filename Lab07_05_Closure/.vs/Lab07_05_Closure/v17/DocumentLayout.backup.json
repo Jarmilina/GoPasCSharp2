@@ -1,0 +1,59 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\Lab07_05_Closure\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{230B2AF9-89E5-4E8F-A487-A1E656DB732D}|Lab07_05_Closure\\Lab07_05_Closure.csproj|c:\\users\\student\\source\\repos\\lab07_05_closure\\lab07_05_closure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{230B2AF9-89E5-4E8F-A487-A1E656DB732D}|Lab07_05_Closure\\Lab07_05_Closure.csproj|solutionrelative:lab07_05_closure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{230B2AF9-89E5-4E8F-A487-A1E656DB732D}|Lab07_05_Closure\\Lab07_05_Closure.csproj|c:\\users\\student\\source\\repos\\lab07_05_closure\\lab07_05_closure\\myclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{230B2AF9-89E5-4E8F-A487-A1E656DB732D}|Lab07_05_Closure\\Lab07_05_Closure.csproj|solutionrelative:lab07_05_closure\\myclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyClass.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab07_05_Closure\\Lab07_05_Closure\\MyClass.cs",
+              "RelativeDocumentMoniker": "Lab07_05_Closure\\MyClass.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab07_05_Closure\\Lab07_05_Closure\\MyClass.cs",
+              "RelativeToolTip": "Lab07_05_Closure\\MyClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:41:08.956Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab07_05_Closure\\Lab07_05_Closure\\Program.cs",
+              "RelativeDocumentMoniker": "Lab07_05_Closure\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab07_05_Closure\\Lab07_05_Closure\\Program.cs",
+              "RelativeToolTip": "Lab07_05_Closure\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:35:59.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

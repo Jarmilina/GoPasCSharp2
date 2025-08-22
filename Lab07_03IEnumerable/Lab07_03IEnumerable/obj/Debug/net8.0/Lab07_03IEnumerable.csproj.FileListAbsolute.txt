@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\obj\Debug\net8.0\Lab07_03IEnumerable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\obj\Debug\net8.0\Lab07_03IEnumerable.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\obj\Debug\net8.0\Lab07_03IEnumerable.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\obj\Debug\net8.0\Lab07_03IEnumerable.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\bin\Debug\net8.0\Lab07_03IEnumerable.exe
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\bin\Debug\net8.0\Lab07_03IEnumerable.deps.json
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\bin\Debug\net8.0\Lab07_03IEnumerable.runtimeconfig.json
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\bin\Debug\net8.0\Lab07_03IEnumerable.dll
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\bin\Debug\net8.0\Lab07_03IEnumerable.pdb
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\obj\Debug\net8.0\Lab07_03IEnumerable.dll
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\obj\Debug\net8.0\refint\Lab07_03IEnumerable.dll
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\obj\Debug\net8.0\Lab07_03IEnumerable.pdb
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\obj\Debug\net8.0\Lab07_03IEnumerable.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab07_03IEnumerable\Lab07_03IEnumerable\obj\Debug\net8.0\ref\Lab07_03IEnumerable.dll

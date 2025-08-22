@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|c:\\users\\student\\source\\repos\\lab02_05_interface\\lab02_05_interface\\mobilepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|solutionrelative:lab02_05_interface\\mobilepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|c:\\users\\student\\source\\repos\\lab02_05_interface\\lab02_05_interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|solutionrelative:lab02_05_interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|c:\\users\\student\\source\\repos\\lab02_05_interface\\lab02_05_interface\\paymentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|solutionrelative:lab02_05_interface\\paymentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|c:\\users\\student\\source\\repos\\lab02_05_interface\\lab02_05_interface\\banktransferpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|solutionrelative:lab02_05_interface\\banktransferpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|c:\\users\\student\\source\\repos\\lab02_05_interface\\lab02_05_interface\\cardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|solutionrelative:lab02_05_interface\\cardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|c:\\users\\student\\source\\repos\\lab02_05_interface\\lab02_05_interface\\ipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F79A172-2229-467F-AA6B-55BADF41AF83}|lab02_05_Interface\\lab02_05_Interface.csproj|solutionrelative:lab02_05_interface\\ipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MobilePayment.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\MobilePayment.cs",
+              "RelativeDocumentMoniker": "lab02_05_Interface\\MobilePayment.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\MobilePayment.cs",
+              "RelativeToolTip": "lab02_05_Interface\\MobilePayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:59:59.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentManager.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\PaymentManager.cs",
+              "RelativeDocumentMoniker": "lab02_05_Interface\\PaymentManager.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\PaymentManager.cs",
+              "RelativeToolTip": "lab02_05_Interface\\PaymentManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:48:37.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BankTransferPayment.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\BankTransferPayment.cs",
+              "RelativeDocumentMoniker": "lab02_05_Interface\\BankTransferPayment.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\BankTransferPayment.cs",
+              "RelativeToolTip": "lab02_05_Interface\\BankTransferPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:41:28.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CardPayment.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\CardPayment.cs",
+              "RelativeDocumentMoniker": "lab02_05_Interface\\CardPayment.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\CardPayment.cs",
+              "RelativeToolTip": "lab02_05_Interface\\CardPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:34:26.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPayment.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\IPayment.cs",
+              "RelativeDocumentMoniker": "lab02_05_Interface\\IPayment.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\IPayment.cs",
+              "RelativeToolTip": "lab02_05_Interface\\IPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:30:36.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\Program.cs",
+              "RelativeDocumentMoniker": "lab02_05_Interface\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\lab02_05_Interface\\lab02_05_Interface\\Program.cs",
+              "RelativeToolTip": "lab02_05_Interface\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:30:28.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

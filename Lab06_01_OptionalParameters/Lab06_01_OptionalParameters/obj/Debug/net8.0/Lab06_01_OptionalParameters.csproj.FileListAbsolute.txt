@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\bin\Debug\net8.0\Lab06_01_OptionalParameters.exe
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\bin\Debug\net8.0\Lab06_01_OptionalParameters.deps.json
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\bin\Debug\net8.0\Lab06_01_OptionalParameters.runtimeconfig.json
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\bin\Debug\net8.0\Lab06_01_OptionalParameters.dll
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\bin\Debug\net8.0\Lab06_01_OptionalParameters.pdb
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\obj\Debug\net8.0\Lab06_01_OptionalParameters.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\obj\Debug\net8.0\Lab06_01_OptionalParameters.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\obj\Debug\net8.0\Lab06_01_OptionalParameters.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\obj\Debug\net8.0\Lab06_01_OptionalParameters.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\obj\Debug\net8.0\Lab06_01_OptionalParameters.dll
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\obj\Debug\net8.0\refint\Lab06_01_OptionalParameters.dll
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\obj\Debug\net8.0\Lab06_01_OptionalParameters.pdb
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\obj\Debug\net8.0\Lab06_01_OptionalParameters.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab06_01_OptionalParameters\Lab06_01_OptionalParameters\obj\Debug\net8.0\ref\Lab06_01_OptionalParameters.dll

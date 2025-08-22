@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\source\\repos\\Lab06_04_Tuples\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E877D013-5A14-4EF4-A3F6-832493EAE12B}|Lab06_04_Tuples\\Lab06_04_Tuples.csproj|c:\\users\\student\\source\\repos\\lab06_04_tuples\\lab06_04_tuples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E877D013-5A14-4EF4-A3F6-832493EAE12B}|Lab06_04_Tuples\\Lab06_04_Tuples.csproj|solutionrelative:lab06_04_tuples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\source\\repos\\Lab06_04_Tuples\\Lab06_04_Tuples\\Program.cs",
+              "RelativeDocumentMoniker": "Lab06_04_Tuples\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\source\\repos\\Lab06_04_Tuples\\Lab06_04_Tuples\\Program.cs",
+              "RelativeToolTip": "Lab06_04_Tuples\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:59:03.415Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

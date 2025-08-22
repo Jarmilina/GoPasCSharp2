@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\bin\Debug\net8.0\Lab11_01_ResourceManagement.exe
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\bin\Debug\net8.0\Lab11_01_ResourceManagement.deps.json
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\bin\Debug\net8.0\Lab11_01_ResourceManagement.runtimeconfig.json
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\bin\Debug\net8.0\Lab11_01_ResourceManagement.dll
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\bin\Debug\net8.0\Lab11_01_ResourceManagement.pdb
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\obj\Debug\net8.0\Lab11_01_ResourceManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\obj\Debug\net8.0\Lab11_01_ResourceManagement.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\obj\Debug\net8.0\Lab11_01_ResourceManagement.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\obj\Debug\net8.0\Lab11_01_ResourceManagement.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\obj\Debug\net8.0\Lab11_01_ResourceManagement.dll
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\obj\Debug\net8.0\refint\Lab11_01_ResourceManagement.dll
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\obj\Debug\net8.0\Lab11_01_ResourceManagement.pdb
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\obj\Debug\net8.0\Lab11_01_ResourceManagement.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab11_01_ResourceManagement\Lab11_01_ResourceManagement\obj\Debug\net8.0\ref\Lab11_01_ResourceManagement.dll

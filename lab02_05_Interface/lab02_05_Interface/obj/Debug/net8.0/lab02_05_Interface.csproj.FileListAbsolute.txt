@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\obj\Debug\net8.0\lab02_05_Interface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\obj\Debug\net8.0\lab02_05_Interface.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\obj\Debug\net8.0\lab02_05_Interface.AssemblyInfo.cs
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\obj\Debug\net8.0\lab02_05_Interface.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\bin\Debug\net8.0\lab02_05_Interface.exe
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\bin\Debug\net8.0\lab02_05_Interface.deps.json
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\bin\Debug\net8.0\lab02_05_Interface.runtimeconfig.json
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\bin\Debug\net8.0\lab02_05_Interface.dll
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\bin\Debug\net8.0\lab02_05_Interface.pdb
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\obj\Debug\net8.0\lab02_05_Interface.dll
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\obj\Debug\net8.0\refint\lab02_05_Interface.dll
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\obj\Debug\net8.0\lab02_05_Interface.pdb
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\obj\Debug\net8.0\lab02_05_Interface.genruntimeconfig.cache
+C:\Users\Student\source\repos\lab02_05_Interface\lab02_05_Interface\obj\Debug\net8.0\ref\lab02_05_Interface.dll

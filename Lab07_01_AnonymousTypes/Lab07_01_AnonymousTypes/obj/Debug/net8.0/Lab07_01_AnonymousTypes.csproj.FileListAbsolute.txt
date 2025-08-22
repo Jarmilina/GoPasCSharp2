@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\bin\Debug\net8.0\Lab07_01_AnonymousTypes.exe
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\bin\Debug\net8.0\Lab07_01_AnonymousTypes.deps.json
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\bin\Debug\net8.0\Lab07_01_AnonymousTypes.runtimeconfig.json
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\bin\Debug\net8.0\Lab07_01_AnonymousTypes.dll
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\bin\Debug\net8.0\Lab07_01_AnonymousTypes.pdb
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\obj\Debug\net8.0\Lab07_01_AnonymousTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\obj\Debug\net8.0\Lab07_01_AnonymousTypes.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\obj\Debug\net8.0\Lab07_01_AnonymousTypes.AssemblyInfo.cs
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\obj\Debug\net8.0\Lab07_01_AnonymousTypes.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\obj\Debug\net8.0\Lab07_01_AnonymousTypes.dll
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\obj\Debug\net8.0\refint\Lab07_01_AnonymousTypes.dll
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\obj\Debug\net8.0\Lab07_01_AnonymousTypes.pdb
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\obj\Debug\net8.0\Lab07_01_AnonymousTypes.genruntimeconfig.cache
+C:\Users\Student\source\repos\Lab07_01_AnonymousTypes\Lab07_01_AnonymousTypes\obj\Debug\net8.0\ref\Lab07_01_AnonymousTypes.dll
